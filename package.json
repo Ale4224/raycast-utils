@@ -60,13 +60,87 @@
           ]
         }
       ]
+    },
+    {
+      "name": "base64",
+      "title": "Base64 Encode / Decode",
+      "subtitle": "Personal Utils",
+      "description": "Encode text to Base64 or decode Base64, from the clipboard or what you type, with a preview.",
+      "icon": "base64-icon.png",
+      "mode": "view",
+      "keywords": [
+        "base64",
+        "b64",
+        "encode",
+        "decode",
+        "atob",
+        "btoa"
+      ]
+    },
+    {
+      "name": "encode-base64",
+      "title": "Encode Base64",
+      "subtitle": "Personal Utils",
+      "description": "Instantly encode the argument, selected text, or clipboard to Base64.",
+      "icon": "base64-icon.png",
+      "mode": "no-view",
+      "keywords": [
+        "base64",
+        "b64",
+        "btoa"
+      ],
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "placeholder": "Text (or selection)",
+          "required": false
+        },
+        {
+          "name": "variant",
+          "type": "dropdown",
+          "placeholder": "Variant",
+          "required": false,
+          "data": [
+            {
+              "title": "Standard",
+              "value": "standard"
+            },
+            {
+              "title": "URL-safe",
+              "value": "url-safe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "decode-base64",
+      "title": "Decode Base64",
+      "subtitle": "Personal Utils",
+      "description": "Instantly decode Base64 (standard or URL-safe) from the argument, selected text, or clipboard.",
+      "icon": "base64-icon.png",
+      "mode": "no-view",
+      "keywords": [
+        "base64",
+        "b64",
+        "atob"
+      ],
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "placeholder": "Base64 (or selection)",
+          "required": false
+        }
+      ]
     }
   ],
   "preferences": [
     {
       "name": "primaryAction",
       "title": "Primary Action",
-      "description": "What Enter does with the generated text.",
+      "description": "What Enter (and the quick commands) do with the result.",
       "type": "dropdown",
       "required": false,
       "default": "copy",

@@ -8,8 +8,11 @@ A personal Raycast extension where small utilities live. Not published to the st
 | --- | --- |
 | **Generate Lorem Ipsum** | Type a number in the search bar, pick Paragraphs / Sentences / Words, preview it, then copy (↵) or paste. `⌘R` regenerates. |
 | **Quick Lorem Ipsum** | No UI: takes a count and unit as arguments and copies (or pastes) right away. Defaults to 3 paragraphs. |
+| **Base64 Encode / Decode** | Converts the clipboard, or whatever you type, and previews Encode, Encode (URL-safe) and Decode side by side. Decode accepts standard or URL-safe Base64, missing padding, line breaks and `data:…;base64,` URIs; binary results are shown and copied as hex. `⌘I` feeds a result back in as input. |
+| **Encode Base64** | No UI: encodes the argument, else the selected text, else the clipboard, and copies (or pastes) the result. Optional URL-safe variant. |
+| **Decode Base64** | No UI: same input order as Encode Base64; shows a HUD with the reason if the input isn't valid Base64. |
 
-Preferences (Raycast Settings → Extensions → Personal Utils): Enter copies or pastes, and whether text starts with "Lorem ipsum dolor sit amet…".
+Preferences (Raycast Settings → Extensions → Personal Utils): whether Enter and the quick commands copy or paste, and whether text starts with "Lorem ipsum dolor sit amet…".
 
 ## Development
 
